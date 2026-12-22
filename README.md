@@ -1,3 +1,5 @@
+![Truffle Proxy: one-toggle VLESS + REALITY proxy for your handheld](docs/banner.webp)
+
 # Truffle Proxy (Decky Loader)
 
 Decky plugin for VLESS + REALITY with local Xray listeners:
@@ -87,6 +89,12 @@ The Xray binary is not stored in the repository. Put a Linux x86-64 build of
 if it is missing, the plugin downloads v26.2.6 on first start.
 
 ## Install on Steam Deck
+
+Download the ready-made zip from
+[Releases](https://github.com/koffcheck/truffle-proxy/releases/latest), install it in
+Decky Loader from the zip file, then open Truffle Proxy and add a VLESS profile.
+
+To package it yourself:
 
 1. Make sure `bin/xray` exists and is executable:
 ```bash
