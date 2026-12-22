@@ -1,0 +1,21 @@
+# Personal profiles, keys and runtime state
+data/
+
+# Dependencies and build output
+node_modules/
+dist/
+__pycache__/
+*.pyc
+
+# Bundled Xray binary and release archives
+bin/xray
+release/
+*.zip
+
+# Stale root bundle; the plugin loads dist/index.js
+/index.js
+
+# Unrelated third-party template
+agent-ui/
+
+.DS_Store
